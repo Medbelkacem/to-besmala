@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { LANGS, LANG_LABELS, LANG_NAMES } from "@/content/douha";
+import { LANGS, LANG_LABELS, LANG_NAMES } from "@/content/besmala";
 import { useLanguage } from "@/lib/language";
 
 export default function LanguageSwitcher() {

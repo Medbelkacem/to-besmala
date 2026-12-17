@@ -44,7 +44,7 @@ export default function Letter() {
 
         <div className="relative">
           {!isArabic ? (
-            <p className="script-arabic mb-3 text-[1.35rem] text-ink/45">ضحى،</p>
+            <p className="script-arabic mb-3 text-[1.35rem] text-ink/45">بسملة،</p>
           ) : null}
 
           <motion.p

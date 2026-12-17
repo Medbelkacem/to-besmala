@@ -1,5 +1,5 @@
 /**
- * All written content for "To Douha" / "إلى ضحى".
+ * All written content for "To Besmala" / "إلى بسملة".
  *
  * Every word here is original prose written for this project. No passage is
  * quoted from any copyrighted work; Russian authors are referenced by name only.
@@ -172,7 +172,7 @@ export interface SiteContent {
 
 const ar: SiteContent = {
   meta: {
-    title: "إلى ضحى",
+    title: "إلى بسملة",
     description: "رسالةٌ رقمية في ثمانية فصول، كُتبت لشخصٍ واحد.",
   },
   ui: {
@@ -202,8 +202,8 @@ const ar: SiteContent = {
   ],
   hero: {
     label: "الفصل الأول",
-    title: "إلى ضحى",
-    script: "إلى ضحى",
+    title: "إلى بسملة",
+    script: "إلى بسملة",
     subtitle: [
       "بعض الأشخاص يدخلون حياتنا كلحظات،",
       "والبعض الآخر يصبح فصلًا منها.",
@@ -343,7 +343,7 @@ const ar: SiteContent = {
   letter: {
     label: "الفصل السادس",
     title: "الرسالة",
-    salutation: "ضحى،",
+    salutation: "بسملة،",
     paragraphs: [
       "أكتب إليكِ كما كان الناس يكتبون قديمًا: على مهل، وعلى افتراضِ أنّ للكلمات ثمنًا ما زال يُدفع.",
       "لن أتظاهر بأنّ هذه رسالة صغيرة. كان الأسهل أن أصمت وأحتفظ بأمانِ البقاء مجرّد شخصٍ تتحدّثين معه؛ لكنّ الصمت لا يكون أنيقًا إلا حين لا يوجد شيء صحيح يُقال، وليست هذه حالي.",
@@ -362,7 +362,7 @@ const ar: SiteContent = {
   question: {
     label: "الفصل السابع",
     title: "السؤال",
-    intro: "لديّ سؤال لكِ يا ضحى.",
+    intro: "لديّ سؤال لكِ يا بسملة.",
     cta: "افتحي الرسالة",
     letter: [
       "أنا لا أعرف ماذا سيكتب المستقبل، ولا أريد أن أفرض عليه نهايةً من الآن.",
@@ -388,7 +388,7 @@ const ar: SiteContent = {
     titleAfter: "النهاية؟",
     lines: ["ربما هذه ليست النهاية.", "ربما هي مجرّد الصفحة الأولى."],
     signature: "— CL4Y",
-    dedication: "إلى ضحى.",
+    dedication: "إلى بسملة.",
   },
   footer: {
     line: "كُتبت في مكانٍ ما بين سؤالٍ وإجابة.",
@@ -410,7 +410,7 @@ const ar: SiteContent = {
 
 const en: SiteContent = {
   meta: {
-    title: "To Douha",
+    title: "To Besmala",
     description: "A digital letter in eight chapters, written for one person.",
   },
   ui: {
@@ -440,8 +440,8 @@ const en: SiteContent = {
   ],
   hero: {
     label: "Chapter I",
-    title: "To Douha",
-    script: "إلى ضحى",
+    title: "To Besmala",
+    script: "إلى بسملة",
     subtitle: [
       "Some people enter our lives as moments.",
       "Others become chapters.",
@@ -582,7 +582,7 @@ const en: SiteContent = {
   letter: {
     label: "Chapter VI",
     title: "The Letter",
-    salutation: "Douha,",
+    salutation: "Besmala,",
     paragraphs: [
       "I am writing this the way people used to write: slowly, and on the assumption that words still cost something.",
       "I will not pretend this is a small message. It would be easier to stay quiet and keep the safety of being merely someone you talk to. But silence is only elegant when there is nothing true to say, and that is not my situation.",
@@ -601,7 +601,7 @@ const en: SiteContent = {
   question: {
     label: "Chapter VII",
     title: "The Question",
-    intro: "I have a question for you, Douha.",
+    intro: "I have a question for you, Besmala.",
     cta: "Open the letter",
     letter: [
       "I do not know what the future will write, and I do not want to force an ending onto it now.",
@@ -627,7 +627,7 @@ const en: SiteContent = {
     titleAfter: "The End?",
     lines: ["Perhaps this is not the end.", "Perhaps it is simply the first page."],
     signature: "— CL4Y",
-    dedication: "To Douha.",
+    dedication: "To Besmala.",
   },
   footer: {
     line: "Written somewhere between a question and an answer.",
@@ -649,7 +649,7 @@ const en: SiteContent = {
 
 const fr: SiteContent = {
   meta: {
-    title: "À Douha",
+    title: "À Besmala",
     description: "Une lettre numérique en huit chapitres, écrite pour une seule personne.",
   },
   ui: {
@@ -679,8 +679,8 @@ const fr: SiteContent = {
   ],
   hero: {
     label: "Chapitre I",
-    title: "À Douha",
-    script: "إلى ضحى",
+    title: "À Besmala",
+    script: "إلى بسملة",
     subtitle: [
       "Certaines personnes entrent dans nos vies comme des instants.",
       "D’autres en deviennent un chapitre.",
@@ -821,7 +821,7 @@ const fr: SiteContent = {
   letter: {
     label: "Chapitre VI",
     title: "La Lettre",
-    salutation: "Douha,",
+    salutation: "Besmala,",
     paragraphs: [
       "Je t’écris comme on écrivait autrefois : lentement, et en supposant que les mots coûtent encore quelque chose.",
       "Je ne prétendrai pas que ceci est un petit message. Il serait plus facile de me taire et de garder la sécurité de n’être qu’une personne à qui tu parles. Mais le silence n’est élégant que lorsqu’il n’y a rien de vrai à dire, et ce n’est pas mon cas.",
@@ -840,7 +840,7 @@ const fr: SiteContent = {
   question: {
     label: "Chapitre VII",
     title: "La Question",
-    intro: "J’ai une question pour toi, Douha.",
+    intro: "J’ai une question pour toi, Besmala.",
     cta: "Ouvrir la lettre",
     letter: [
       "Je ne sais pas ce que l’avenir écrira, et je ne veux pas lui imposer une fin dès maintenant.",
@@ -869,7 +869,7 @@ const fr: SiteContent = {
       "C’est peut-être simplement la première page.",
     ],
     signature: "— CL4Y",
-    dedication: "À Douha.",
+    dedication: "À Besmala.",
   },
   footer: {
     line: "Écrit quelque part entre une question et une réponse.",
@@ -885,10 +885,10 @@ const fr: SiteContent = {
   },
 };
 
-export const douhaContent: Record<Lang, SiteContent> = { ar, en, fr };
+export const besmalaContent: Record<Lang, SiteContent> = { ar, en, fr };
 
 export function getContent(lang: Lang): SiteContent {
-  return douhaContent[lang] ?? douhaContent[DEFAULT_LANG];
+  return besmalaContent[lang] ?? besmalaContent[DEFAULT_LANG];
 }
 
 /** The language used for the facing (translated) page of the Russian book. */

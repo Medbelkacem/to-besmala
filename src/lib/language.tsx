@@ -15,9 +15,9 @@ import {
   getContent,
   type Lang,
   type SiteContent,
-} from "@/content/douha";
+} from "@/content/besmala";
 
-const STORAGE_KEY = "to-douha:lang";
+const STORAGE_KEY = "to-besmala:lang";
 
 interface LanguageContextValue {
   lang: Lang;

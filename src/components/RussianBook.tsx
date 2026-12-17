@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { douhaContent, facingLang } from "@/content/douha";
+import { besmalaContent, facingLang } from "@/content/besmala";
 import { useLanguage } from "@/lib/language";
 import { EASE, viewportSoft } from "@/lib/motion";
 import ChapterHeader from "./ChapterHeader";
@@ -18,8 +18,8 @@ export default function RussianBook() {
   const [direction, setDirection] = useState(1);
   const bookRef = useRef<HTMLDivElement | null>(null);
 
-  const arabicSpreads = douhaContent.ar.book.spreads;
-  const facingSpreads = douhaContent[facingLang(lang)].book.spreads;
+  const arabicSpreads = besmalaContent.ar.book.spreads;
+  const facingSpreads = besmalaContent[facingLang(lang)].book.spreads;
   const total = arabicSpreads.length;
 
   const go = useCallback(
@@ -132,7 +132,7 @@ export default function RussianBook() {
                 {/* Arabic page */}
                 <article className="relative flex flex-col">
                   <p className="script-arabic type-numeral mb-6 text-ink/35">
-                    {douhaContent.ar.ui.page} {leftPageNumber}
+                    {besmalaContent.ar.ui.page} {leftPageNumber}
                   </p>
                   <h3 className="script-arabic ink-bleed mb-6 text-[1.6rem] text-ink sm:text-[1.75rem]">
                     {arabic.title}
@@ -154,7 +154,7 @@ export default function RussianBook() {
                 {/* Facing page — English or French */}
                 <article className="relative flex flex-col">
                   <p className="type-numeral mb-6 text-end text-ink/35">
-                    {douhaContent[facingLang(lang)].ui.page}{" "}
+                    {besmalaContent[facingLang(lang)].ui.page}{" "}
                     {leftPageNumber + 1}
                   </p>
                   <h3 className="script-latin ink-bleed mb-6 font-latin text-[1.6rem] italic text-ink sm:text-[1.85rem]">

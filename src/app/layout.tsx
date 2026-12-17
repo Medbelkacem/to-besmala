@@ -27,13 +27,13 @@ const amiri = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "إلى ضحى · To Douha",
+  title: "إلى بسملة · To Besmala",
   description:
     "رسالةٌ رقمية في ثمانية فصول، كُتبت لشخصٍ واحد. — A digital letter in eight chapters, written for one person.",
   authors: [{ name: "CL4Y" }],
-  keywords: ["To Douha", "إلى ضحى", "letter", "chapters"],
+  keywords: ["To Besmala", "إلى بسملة", "letter", "chapters"],
   openGraph: {
-    title: "إلى ضحى · To Douha",
+    title: "إلى بسملة · To Besmala",
     description:
       "Some people enter our lives as moments. Others become chapters.",
     type: "website",

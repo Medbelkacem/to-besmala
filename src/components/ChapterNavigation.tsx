@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
-import { CHAPTER_IDS, ROMAN } from "@/content/douha";
+import { CHAPTER_IDS, ROMAN } from "@/content/besmala";
 import { useLanguage } from "@/lib/language";
 import { useActiveChapter } from "@/lib/useActiveChapter";
 

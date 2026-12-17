@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
-import { ROMAN } from "@/content/douha";
+import { ROMAN } from "@/content/besmala";
 import { useLanguage } from "@/lib/language";
 import { EASE } from "@/lib/motion";
 import { useActiveChapter } from "@/lib/useActiveChapter";

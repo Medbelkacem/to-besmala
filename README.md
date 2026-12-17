@@ -1,4 +1,4 @@
-# إلى ضحى · To Douha
+# إلى بسملة · To Besmala
 
 An interactive digital letter in eight chapters — a single-page reading
 experience with the atmosphere of a Russian novel: dark paper, candlelight,
@@ -57,10 +57,10 @@ No backend, no database, no analytics, no tracking. The page is fully static.
 
 ## Editing the writing
 
-Every word on the site lives in **`src/content/douha.ts`**, keyed by language:
+Every word on the site lives in **`src/content/besmala.ts`**, keyed by language:
 
 ```ts
-export const douhaContent: Record<Lang, SiteContent> = { ar, en, fr };
+export const besmalaContent: Record<Lang, SiteContent> = { ar, en, fr };
 ```
 
 Change the text there and nothing else needs touching. The shape is typed, so a
